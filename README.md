@@ -27,9 +27,5 @@
       </a>
       <br>
       <sub style="color: #8b949e;">你知道吗？Lv.35 左右的一般来说都是开挂的挂狗.</sub>
-    </td>
-    <td align="center" valign="middle" width="50%">
-      [![GitHub Streak](https://streak-stats.demolab.com/?user=billow-css)](https://git.io/streak-stats)
-    </td>
   </tr>
 </table>
