@@ -29,7 +29,7 @@
       <sub style="color: #8b949e;">你知道吗？Lv.35 左右的一般来说都是开挂的挂狗.</sub>
     </td>
     <td align="center" valign="middle" width="50%">
-      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=billow-css&layout=donut&theme=transparent&hide_border=true" alt="Top Langs" width="100%" style="max-width: 400px;" />
+      [![GitHub Streak](https://streak-stats.demolab.com/?user=billow-css)](https://git.io/streak-stats)
     </td>
   </tr>
 </table>
